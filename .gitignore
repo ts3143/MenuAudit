@@ -1,0 +1,15 @@
+.env
+.env.local
+*.env
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+.next/
+.vercel/
+.DS_Store
+api/.cache/
+CLAUDE.md
+docs/DESIGN.md
+docs/

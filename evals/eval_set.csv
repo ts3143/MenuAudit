@@ -1,0 +1,2 @@
+restaurant_name,city,neighborhood,website_url,cuisine,my_verdict,confidence_1to5,why_one_line,dishes_to_judge,ambiance_notes,known_fees,been_there
+Example Pizzeria,New York,Upper West Side,https://example.com,Pizza,fair,4,Solid neighborhood slice spot priced in line,margherita;pepperoni,bright casual small,none,yes
